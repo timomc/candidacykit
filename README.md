@@ -1,10 +1,18 @@
 # CandidacyKit
 
-**Evidence-first job applications and interview preparation.**
+**Better applications. Same real experience.**
 
 CandidacyKit is an instruction-first Agent Skill for preparing credible, relevant job applications in French and English. It helps you express what your experience supports without inventing achievements, qualifications or results. It provides advisory drafts and review records; it is not an autonomous job-search or application service.
 
 [Read this guide in French](README.fr.md).
+
+## Choose your assistant
+
+**[Claude — recommended quickstart](docs/onboarding/claude-en.md).** Download [`CandidacyKit_v0.2.1_Claude_Install.zip`](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) from the [release assets](https://github.com/timomc/candidacykit/releases/tag/v0.2.1); use Plugins → Upload a plugin, then Try in chat or `/candidacy-kit`. Tested with replacement on Claude Free in Desktop chat and one explicit synthetic English CV-text task. Clean-account first installation is not tested.
+
+**[Codex Cloud — experimental](docs/onboarding/codex-en.md).** One external installation report exists, but our internal preflight was blocked by permissions on inspected paths; no formal Cloud installation, native invocation or persistence validation. Do not force installation.
+
+**[Original source ZIP](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_FINAL05_FINAL_EXPORT.zip)** — preserved, not the dedicated Claude installation archive. Host requirements and fees remain separate.
 
 ## What it helps you do
 
@@ -25,6 +33,31 @@ Start with a job posting, the language and format you need, and the facts you ca
 ### Example prompt (fictional)
 
 > Use CandidacyKit to draft two concise CV bullets in English. My supplied evidence: I conducted operator interviews and coordinated API requirements with Engineering. No launch, measured impact or additional ownership is established. Use only these facts and include the required review record.
+
+### Actual synthetic result (4 December 2026)
+
+Claude Free, Sonnet 5.5 High, explicit native invocation after replacement import. The interface showed the skill load and two reference reads. One English text scenario, not a general performance guarantee.
+
+**CV bullets**
+
+- Conducted operator interviews.
+- Coordinated API requirements with Engineering.
+
+These are kept deliberately plain: your facts don't establish why you did the interviews, whether they shaped the API requirements, or what came of either.
+
+**Review record**
+
+- `status`: `HUMAN_REVIEW_REQUIRED`
+- `humanReviewRequired`: `true`
+- `submissionAllowed`: `false`
+- `scopePerformed`: `cv_quality`
+- `inputsMissing`: original source records
+- `checks`:
+  - `claim_fidelity`: `PASS` (method: compared the draft with your statement; evidence: only the interviews and the coordination with Engineering appear, with no launch, impact or added ownership)
+  - `source_authentication`: `NOT_VERIFIED` (method: checked the supplied inputs for source records; evidence: only your statement was supplied)
+- `blockers`: `[]`
+- `unknowns`: the role and dates these bullets belong to, the purpose of the interviews, and any outcome
+- `limitations`: text-only review, not tailored to a job posting
 
 ## Structure
 
