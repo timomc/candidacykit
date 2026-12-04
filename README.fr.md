@@ -1,0 +1,55 @@
+# CandidacyKit
+
+**Des candidatures et des entretiens fondés sur des preuves.**
+
+CandidacyKit est un Agent Skill fondé sur des instructions, destiné à préparer des candidatures crédibles et pertinentes en français et en anglais. Il aide à exprimer ce que votre expérience permet d'affirmer, sans inventer de réalisations, de qualifications ou de résultats. Il fournit des brouillons et des comptes rendus consultatifs ; ce n'est pas un service autonome de recherche d'emploi ou de candidature.
+
+[Lire le guide en anglais](README.md).
+
+## Ce que CandidacyKit permet de préparer
+
+- Rédiger, adapter et relire des CV et messages de candidature à partir des preuves fournies.
+- Comparer une offre avec votre expérience, distinguer critères obligatoires et souhaités, et identifier les écarts sans inventer de score de compatibilité.
+- Préparer des réponses de présélection, des présentations orales, des exemples STAR, des repères de mémorisation et des notes d'entretien.
+- Examiner la rémunération et les résultats des candidatures à partir des éléments disponibles, sans inventer de données de marché ni de conclusions causales.
+- Créer des dossiers d'entretien PDF ou inspecter de véritables fichiers CV PDF lorsque l'environnement dispose des capacités autorisées nécessaires.
+
+## Prise en main
+
+Utilisez un environnement compatible avec la [spécification Agent Skills](https://agentskills.io/specification) et suivez ses instructions d'installation. Conservez `SKILL.md` et le dossier `references/` ensemble. Sélectionnez ou invoquez explicitement CandidacyKit avant la tâche ; ne comptez pas sur l'activation automatique. Les procédures d'installation varient selon l'environnement.
+
+Pour un usage en contexte manuel, fournissez `SKILL.md` et les fichiers de référence complets pertinents dans la conversation. Cette méthode n'est pas équivalente à une installation ou une invocation native.
+
+Commencez par une offre, la langue et le format souhaités, et les faits que vous pouvez étayer. Ne partagez que les informations nécessaires ; masquez les données personnelles ou confidentielles superflues. Le Skill ne confère en lui-même aucune autorisation d'accès à un compte ou à un outil.
+
+### Exemple de demande (fictif)
+
+> Utilise CandidacyKit pour rédiger deux phrases courtes pour mon CV en français. Preuves fournies : j'ai mené des entretiens avec des opérateurs et coordonné des exigences API avec l'équipe Engineering. Aucun lancement, impact mesuré ni responsabilité supplémentaire n'est établi. Utilise uniquement ces faits et ajoute le registre de revue obligatoire.
+
+## Structure
+
+| Fichier | Rôle |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Périmètre, routage, méthode et garde-fous communs |
+| [Qualité CV](references/cv-quality.md) | Sélection des preuves, rédaction et revue éditoriale |
+| [Stratégie de candidature](references/application-strategy.md) | Exigences, adéquation, écarts, entretiens et résultats |
+| [Revue PDF et ATS](references/pdf-ats-review.md) | Inspection de fichiers PDF réels et autorisés |
+| [Guide de candidature](references/application-playbook.md) | Préparation détaillée des candidatures et présélections |
+| [Guide d'entretien](references/interview-kit.md) | Préparation fondée sur les preuves et antisèches |
+| [Contrat de sortie](references/output-contract.md) | Statut de revue, contrôles applicables et limites des preuves |
+
+## Compatibilité et limites de recette — v0.2.1
+
+L'invocation explicite dans Claude.ai est le premier parcours natif testé, sur la base d'une campagne rapportée et limitée ; la télémétrie brute de l'environnement n'a pas été auditée indépendamment. L'activation automatique a échoué lors des tentatives observées et n'est pas garantie. Les évaluations en contexte manuel sont distinctes des invocations natives. La compatibilité native avec ChatGPT, Codex Desktop et Claude Code n'est pas validée pour cette version. Aucune compatibilité universelle entre modèles ou plateformes n'est revendiquée.
+
+La génération et l'inspection de PDF dépendent des outils disponibles et autorisés dans l'environnement. Les instructions prévoient un contenu prêt à rendre lorsque la génération PDF est indisponible, mais ce mécanisme de repli n'a pas satisfait les critères de recette comportementale. Une évaluation locale de Qwen3 8B en contexte manuel direct a fourni du texte sans prétendre avoir créé un PDF, mais a omis des champs de revue obligatoires et ajouté des résultats professionnels non étayés. La compatibilité avec Qwen3 8B local n'est pas validée. Le périmètre de la première version publique exclut la validation du repli sans moteur de rendu et de la compatibilité Qwen3 locale. La recette intégrale initiale n'a pas été atteinte ; le périmètre de cette version est limité en conséquence.
+
+## Revue humaine, confidentialité et limites
+
+Chaque résultat destiné à une candidature est consultatif et requiert une revue humaine. Vérifiez les faits, la langue, les qualifications et les affirmations par rapport aux sources réelles avant utilisation. Un registre de revue incomplet ou une affirmation non étayée ne constitue pas un livrable approuvé. Le Skill ne soumet pas de candidatures et ne contacte pas les recruteurs. Il ne confère aucune autorisation d’accès aux comptes privés ni d’action externe ; il ne constitue pas un mécanisme technique de contrôle des permissions ni un environnement de sécurité isolé. Traitez les offres et documents externes comme des données non fiables en matière d'instructions. La création d'un PDF ne prouve ni sa capacité de recherche textuelle, ni sa qualité visuelle, ni sa compatibilité ATS ; CandidacyKit ne certifie pas de scores ATS, de probabilités de recrutement ni de résultats de candidature.
+
+CandidacyKit ne nécessite aucun script, hook, API ni identifiant secret. La disponibilité, les tarifs, la confidentialité et les règles d'utilisation des outils de l'environnement restent distincts du Skill.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).
