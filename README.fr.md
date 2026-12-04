@@ -1,10 +1,18 @@
 # CandidacyKit
 
-**Des candidatures et des entretiens fondés sur des preuves.**
+**De meilleures candidatures. Toujours votre vraie expérience.**
 
 CandidacyKit est un Agent Skill fondé sur des instructions, destiné à préparer des candidatures crédibles et pertinentes en français et en anglais. Il aide à exprimer ce que votre expérience permet d'affirmer, sans inventer de réalisations, de qualifications ou de résultats. Il fournit des brouillons et des comptes rendus consultatifs ; ce n'est pas un service autonome de recherche d'emploi ou de candidature.
 
 [Lire le guide en anglais](README.md).
+
+## Choisir votre assistant
+
+**[Claude — guide recommandé](docs/onboarding/claude-fr.md).** Téléchargez [`CandidacyKit_v0.2.1_Claude_Install.zip`](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) dans les [assets de la release](https://github.com/timomc/candidacykit/releases/tag/v0.2.1), utilisez Plugins → Upload a plugin, puis Try in chat ou `/candidacy-kit`. Import avec remplacement testé sur Claude Free (chat Desktop), et un scénario fictif de CV textuel en anglais avec invocation explicite. Première installation sur compte vierge non testée.
+
+**[Codex Cloud — expérimental](docs/onboarding/codex-fr.md).** Un retour externe rapporte une installation, mais notre préflight interne a été bloqué par les droits sur les chemins examinés ; aucune validation formelle de l'installation, du chargement natif ou de la persistance Cloud. Ne forcez pas l'installation.
+
+**[ZIP source original](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_FINAL05_FINAL_EXPORT.zip)** — conservé, distinct du ZIP Claude dédié. Les exigences et frais de l'hôte restent distincts.
 
 ## Ce que CandidacyKit permet de préparer
 
@@ -25,6 +33,31 @@ Commencez par une offre, la langue et le format souhaités, et les faits que vou
 ### Exemple de demande (fictif)
 
 > Utilise CandidacyKit pour rédiger deux phrases courtes pour mon CV en français. Preuves fournies : j'ai mené des entretiens avec des opérateurs et coordonné des exigences API avec l'équipe Engineering. Aucun lancement, impact mesuré ni responsabilité supplémentaire n'est établi. Utilise uniquement ces faits et ajoute le registre de revue obligatoire.
+
+### Exemple fictif réellement exécuté (4 décembre 2026)
+
+Claude Free, Sonnet 5.5 High, invocation native explicite après import avec remplacement. L’interface montre le chargement du Skill et la lecture des deux références. Un seul scénario textuel en anglais ; la variante française ci-dessus n’a pas été rejouée. Réponse originale anglaise, non traduite :
+
+**CV bullets**
+
+- Conducted operator interviews.
+- Coordinated API requirements with Engineering.
+
+These are kept deliberately plain: your facts don't establish why you did the interviews, whether they shaped the API requirements, or what came of either.
+
+**Review record**
+
+- `status`: `HUMAN_REVIEW_REQUIRED`
+- `humanReviewRequired`: `true`
+- `submissionAllowed`: `false`
+- `scopePerformed`: `cv_quality`
+- `inputsMissing`: original source records
+- `checks`:
+  - `claim_fidelity`: `PASS` (method: compared the draft with your statement; evidence: only the interviews and the coordination with Engineering appear, with no launch, impact or added ownership)
+  - `source_authentication`: `NOT_VERIFIED` (method: checked the supplied inputs for source records; evidence: only your statement was supplied)
+- `blockers`: `[]`
+- `unknowns`: the role and dates these bullets belong to, the purpose of the interviews, and any outcome
+- `limitations`: text-only review, not tailored to a job posting
 
 ## Structure
 
