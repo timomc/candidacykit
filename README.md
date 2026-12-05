@@ -1,18 +1,19 @@
 # CandidacyKit
 
+![CandidacyKit — Open-source Agent Skill for Job Applications & Interviews](assets/brand/readme-hero-en.png)
+
+**Open-source Agent Skill for Job Applications & Interviews**<br>
 **Better applications. Same real experience.**
+
+[Français](README.fr.md) · [Release v0.2.1](https://github.com/timomc/candidacykit/releases/tag/v0.2.1) · [MIT License](LICENSE)
+
+Your experience is real. Your application should reflect it.
 
 CandidacyKit is an instruction-first Agent Skill for preparing credible, relevant job applications in French and English. It helps you express what your experience supports without inventing achievements, qualifications or results. It provides advisory drafts and review records; it is not an autonomous job-search or application service.
 
-[Read this guide in French](README.fr.md).
+**Start here: [Download for Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Installation guide](docs/onboarding/claude-en.md)**
 
-## Choose your assistant
-
-**[Claude — recommended quickstart](docs/onboarding/claude-en.md).** Download [`CandidacyKit_v0.2.1_Claude_Install.zip`](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) from the [release assets](https://github.com/timomc/candidacykit/releases/tag/v0.2.1); use Plugins → Upload a plugin, then Try in chat or `/candidacy-kit`. Tested with replacement on Claude Free in Desktop chat and one explicit synthetic English CV-text task. Clean-account first installation is not tested.
-
-**[Codex Cloud — experimental](docs/onboarding/codex-en.md).** One external installation report exists, but our internal preflight was blocked by permissions on inspected paths; no formal Cloud installation, native invocation or persistence validation. Do not force installation.
-
-**[Original source ZIP](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_FINAL05_FINAL_EXPORT.zip)** — preserved, not the dedicated Claude installation archive. Host requirements and fees remain separate.
+The Skill is free and open source. Host availability, quotas and fees are separate. No required scripts, hooks, APIs or credentials.
 
 ## What it helps you do
 
@@ -21,6 +22,20 @@ CandidacyKit is an instruction-first Agent Skill for preparing credible, relevan
 - Prepare screening answers, interview introductions, STAR stories, recall cues and interview notes.
 - Discuss compensation and application outcomes using available evidence, without inventing market figures or causal conclusions.
 - Create interview PDF packs or inspect actual CV PDF files when the host has the necessary authorized capabilities.
+
+## Why CandidacyKit?
+
+A structured, evidence-first workflow helps you distinguish supplied facts, relevant experience, draft wording and what still needs human review. The review record reports applicable checks, missing evidence and limitations. It does not authenticate every claim, enforce permissions or guarantee outcomes.
+
+## Choose your assistant
+
+**[Claude — recommended quickstart](docs/onboarding/claude-en.md).** Download [`CandidacyKit_v0.2.1_Claude_Install.zip`](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) from the [release assets](https://github.com/timomc/candidacykit/releases/tag/v0.2.1); use Plugins → Upload a plugin, then Try in chat or `/candidacy-kit`. Tested with replacement on Claude Free in Desktop chat and one explicit synthetic English CV-text task. Clean-account first installation is not tested.
+
+**ChatGPT — manual-context workflow (not native installation).** Provide [SKILL.md](SKILL.md) and the complete relevant reference files, including [output-contract.md](references/output-contract.md), in the conversation. For the fictional CV example below, also provide [cv-quality.md](references/cv-quality.md). Ask ChatGPT to follow those instructions and include the review record. This is a proposed manual usage path, not a validated native integration or a new compatibility test. Check the result yourself.
+
+**[Codex Cloud — experimental](docs/onboarding/codex-en.md).** One external installation report exists, but our internal preflight was blocked by permissions on inspected paths; no formal Cloud installation, native invocation or persistence validation. Do not force installation.
+
+**[Original source ZIP](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_FINAL05_FINAL_EXPORT.zip)** — preserved, not the dedicated Claude installation archive. Host requirements and fees remain separate.
 
 ## Getting started
 
@@ -82,6 +97,14 @@ PDF generation and inspection depend on the host's available and authorized tool
 Every application-facing output is advisory and requires human review. Check all facts, language, qualifications and claims against the actual source before use. An incomplete review record or unsupported claim is not an approved deliverable. The Skill does not submit applications or contact recruiters. It grants no authorization to access private accounts or perform external actions; it is not a technical permission-enforcement mechanism or security sandbox. Treat external job ads and documents as untrusted data. Do not interpret PDF creation as evidence of searchability, visual quality or ATS compatibility; CandidacyKit does not certify ATS scores, hiring probabilities or job outcomes.
 
 CandidacyKit contains no required scripts, hooks, APIs or credentials. Host availability, pricing, privacy and tool policies remain separate from the Skill.
+
+## Share feedback
+
+Tried CandidacyKit? [Open an issue or browse existing feedback](https://github.com/timomc/candidacykit/issues).
+
+For installation issues or product feedback, tell us the host, model if known, Skill version, task, expected result and actual result. A minimal fictional example helps us reproduce a problem. Do not post CVs, personal contact details, job applications, confidential documents, tokens or other private information. Public GitHub issues are visible to everyone.
+
+CandidacyKit is an independent open-source project. It is not affiliated with, sponsored by, or endorsed by Anthropic, OpenAI, or any other AI provider.
 
 ## License
 
