@@ -11,7 +11,7 @@ Votre expérience est réelle. Votre candidature doit la refléter.
 
 CandidacyKit est un Agent Skill fondé sur des instructions, destiné à préparer des candidatures crédibles et pertinentes en français et en anglais. Il aide à exprimer ce que votre expérience permet d'affirmer, sans inventer de réalisations, de qualifications ou de résultats. Il fournit des brouillons et des comptes rendus consultatifs ; ce n'est pas un service autonome de recherche d'emploi ou de candidature.
 
-**Pour commencer : [Télécharger pour Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Guide d'installation](docs/onboarding/claude-fr.md)**
+**Pour commencer : [Télécharger pour Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Guide d'installation](docs/onboarding/claude-fr.md) · [Voir la démo (43 s)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)**
 
 Le Skill est gratuit et open source. La disponibilité, les quotas et les frais de l'environnement restent distincts. Aucun script, hook, API ni identifiant secret requis.
 
@@ -26,6 +26,14 @@ Le Skill est gratuit et open source. La disponibilité, les quotas et les frais 
 ## Pourquoi CandidacyKit ?
 
 Un workflow structuré, fondé sur les preuves, aide à distinguer faits fournis, expériences pertinentes, propositions de rédaction et points restant à examiner. Le registre de revue indique les contrôles applicables, les preuves manquantes et les limites. Il n'authentifie pas toutes les affirmations, ne contrôle pas techniquement les permissions et ne garantit aucun résultat.
+
+## Découvrez CandidacyKit en action
+
+[![Voir la démonstration illustrative de CandidacyKit en 43 secondes](assets/demo/demo-poster.png)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)
+
+[Voir / télécharger la démonstration illustrative (MP4)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4) · Narration et sous-titres à l’écran en anglais.
+
+Cette démonstration illustrative utilise une interface originale reconstituée. CandidacyKit est un Agent Skill, pas une application autonome. Le résultat de CV textuel présenté provient d’un test synthétique de Claude réellement effectué le 4 décembre 2026. Les autres parcours documentés ne sont pas validés par cette démonstration. CandidacyKit est un projet indépendant et n’est approuvé par aucun fournisseur d’IA.
 
 ## Choisir votre assistant
 

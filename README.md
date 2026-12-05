@@ -11,7 +11,7 @@ Your experience is real. Your application should reflect it.
 
 CandidacyKit is an instruction-first Agent Skill for preparing credible, relevant job applications in French and English. It helps you express what your experience supports without inventing achievements, qualifications or results. It provides advisory drafts and review records; it is not an autonomous job-search or application service.
 
-**Start here: [Download for Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Installation guide](docs/onboarding/claude-en.md)**
+**Start here: [Download for Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Installation guide](docs/onboarding/claude-en.md) · [Watch the demo (43 s)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)**
 
 The Skill is free and open source. Host availability, quotas and fees are separate. No required scripts, hooks, APIs or credentials.
 
@@ -26,6 +26,14 @@ The Skill is free and open source. Host availability, quotas and fees are separa
 ## Why CandidacyKit?
 
 A structured, evidence-first workflow helps you distinguish supplied facts, relevant experience, draft wording and what still needs human review. The review record reports applicable checks, missing evidence and limitations. It does not authenticate every claim, enforce permissions or guarantee outcomes.
+
+## See CandidacyKit in action
+
+[![Watch the 43-second illustrative CandidacyKit walkthrough](assets/demo/demo-poster.png)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)
+
+[Watch / download the illustrative demo (MP4)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4) · English narration and on-screen captions.
+
+This illustrative walkthrough uses an original reconstructed interface. CandidacyKit is an Agent Skill, not a standalone application. The CV-text result shown comes from an actual synthetic Claude test conducted on December 4, 2026. Other documented workflows are not validated by this demonstration. CandidacyKit is an independent project and is not endorsed by any AI provider.
 
 ## Choose your assistant
 
