@@ -11,7 +11,7 @@ Your experience is real. Your application should reflect it.
 
 CandidacyKit is an instruction-first Agent Skill for preparing credible, relevant job applications in French and English. It helps you express what your experience supports without inventing achievements, qualifications or results. It provides advisory drafts and review records; it is not an autonomous job-search or application service.
 
-**Start here: [Download for Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Installation guide](docs/onboarding/claude-en.md) · [Watch the demo (43 s)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)**
+**Start here: [Download for Claude](https://github.com/timomc/candidacykit/releases/download/v0.2.1/CandidacyKit_v0.2.1_Claude_Install.zip) · [Installation guide](docs/onboarding/claude-en.md) · [Watch the demo (43 s)](#see-candidacykit-in-action)**
 
 The Skill is free and open source. Host availability, quotas and fees are separate. No required scripts, hooks, APIs or credentials.
 
@@ -29,7 +29,7 @@ A structured, evidence-first workflow helps you distinguish supplied facts, rele
 
 ## See CandidacyKit in action
 
-[![Watch the 43-second illustrative CandidacyKit walkthrough](assets/demo/demo-poster.png)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4)
+![](https://github.com/user-attachments/assets/0b84813a-7f65-4242-aa55-88b6dfd9d456)
 
 [Watch / download the illustrative demo (MP4)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4) · English narration and on-screen captions.
 
