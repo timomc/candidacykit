@@ -29,7 +29,7 @@ Un workflow structuré, fondé sur les preuves, aide à distinguer faits fournis
 
 ## Découvrez CandidacyKit en action
 
-![](https://github.com/user-attachments/assets/0b84813a-7f65-4242-aa55-88b6dfd9d456)
+https://github.com/user-attachments/assets/0b84813a-7f65-4242-aa55-88b6dfd9d456
 
 [Voir / télécharger la démonstration illustrative (MP4)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4) · Narration et sous-titres à l’écran en anglais.
 

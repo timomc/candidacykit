@@ -29,7 +29,7 @@ A structured, evidence-first workflow helps you distinguish supplied facts, rele
 
 ## See CandidacyKit in action
 
-![](https://github.com/user-attachments/assets/0b84813a-7f65-4242-aa55-88b6dfd9d456)
+https://github.com/user-attachments/assets/0b84813a-7f65-4242-aa55-88b6dfd9d456
 
 [Watch / download the illustrative demo (MP4)](assets/demo/candidacykit-demo-v4.3-original-interface-en.mp4) · English narration and on-screen captions.
 
